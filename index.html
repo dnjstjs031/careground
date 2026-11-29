@@ -171,7 +171,7 @@ body.g .site{display:none}
  .hero-top{display:contents}
  .hero .wrap{display:flex;flex-direction:column}
  .hero-top>div:first-child{order:1}
- .scene-m{display:block;order:2;height:min(92vw,380px);margin:8px auto 16px;width:100%}
+ .scene-m{display:block;order:2;aspect-ratio:780/400;margin:18px -16px 18px;width:calc(100% + 32px)}
  .hero-side{order:3}
  .hero h1{font-size:clamp(44px,13vw,64px)}
  .steps{grid-template-columns:minmax(0,1fr)}
@@ -219,26 +219,42 @@ body.g .site{display:none}
    </div>
   </div>
   <div class="scene-m" aria-hidden="true">
-   <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid meet">
+   <svg viewBox="290 95 780 400" preserveAspectRatio="xMidYMid meet">
+    <rect x="0" y="0" width="1200" height="500" fill="#2E50A0"/>
     
-    <g transform="translate(30 40)">
-     <rect x="10" y="132" width="330" height="16" rx="8" fill="#1B326B" opacity=".45"/>
-     <rect x="0" y="0" width="340" height="124" rx="26" fill="url(#body)"/>
-     <path d="M0 78 H340 V100 Q340 124 316 124 H24 Q0 124 0 100Z" fill="#D3DCEE"/>
-     <path d="M26 6 H314" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-     <rect x="26" y="88" width="288" height="22" rx="11" fill="#1B326B"/>
-     <g stroke="#3A5DB0" stroke-width="3"><path d="M50 94 l14 10 M90 94 l14 10 M130 94 l14 10 M170 94 l14 10 M210 94 l14 10 M250 94 l14 10 M290 94 l14 10"/></g>
-     <circle cx="300" cy="40" r="7" fill="#FFEC8A"/><circle cx="300" cy="40" r="14" fill="#FFEC8A" opacity=".25"/>
-     <text x="36" y="50" font-family="Black Han Sans" font-size="21" fill="#2E50A0">CARE GROUND</text>
+    
+    <!-- airflow -->
+    <g transform="translate(170 0)"><g fill="none" stroke-linecap="round">
+     <path class="flow" d="M420 300 C470 370 560 400 700 410 S940 400 1120 360" stroke="url(#air)" stroke-width="10"/>
+     <path class="flow" d="M460 302 C520 390 650 440 820 450 S1020 440 1180 420" stroke="url(#air)" stroke-width="7" style="animation-delay:-.8s"/>
+     <path class="flow" d="M380 300 C410 360 480 410 600 440 S800 470 960 480" stroke="url(#air)" stroke-width="6" style="animation-delay:-1.6s"/>
     </g>
-    <g fill="none" stroke-linecap="round">
-     <path class="flow" d="M80 160 C60 220 120 250 100 320 S120 380 90 400" stroke="url(#airv)" stroke-width="7"/>
-     <path class="flow" d="M150 162 C140 230 200 250 180 320 S200 380 170 400" stroke="url(#airv)" stroke-width="8" style="animation-delay:-.6s"/>
-     <path class="flow" d="M220 162 C230 230 280 250 260 320 S280 380 250 400" stroke="url(#airv)" stroke-width="7" style="animation-delay:-1.2s"/>
-     <path class="flow" d="M290 160 C310 220 350 250 330 320 S350 380 320 400" stroke="url(#airv)" stroke-width="6" style="animation-delay:-1.8s"/>
+    <!-- wall AC -->
+    <g transform="translate(150 120)">
+     <rect x="14" y="196" width="560" height="22" rx="11" fill="#1B326B" opacity=".45"/>
+     <rect x="0" y="0" width="560" height="190" rx="34" fill="url(#body)"/>
+     <path d="M0 120 H560 V156 Q560 190 526 190 H34 Q0 190 0 156Z" fill="#D3DCEE"/>
+     <rect x="0" y="0" width="560" height="190" rx="34" fill="none" stroke="#fff" stroke-width="3"/>
+     <path d="M34 8 H526" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+     <rect x="40" y="138" width="480" height="30" rx="15" fill="#1B326B"/>
+     <g stroke="#3A5DB0" stroke-width="4">
+      <path d="M70 146 l20 14 M120 146 l20 14 M170 146 l20 14 M220 146 l20 14 M270 146 l20 14 M320 146 l20 14 M370 146 l20 14 M420 146 l20 14 M470 146 l20 14"/>
+     </g>
+     <circle cx="490" cy="62" r="9" fill="#FFEC8A"/>
+     <circle cx="490" cy="62" r="18" fill="#FFEC8A" opacity=".25"/>
+     <text x="60" y="74" font-family="Black Han Sans" font-size="30" fill="#2E50A0">CARE GROUND</text>
+    </g></g>
+    <!-- sparkles -->
+    <g fill="#fff">
+     <g transform="translate(110 110) scale(1.6)"><use href="#spk" class="twk"/></g>
+     <g transform="translate(760 120) scale(1.1)"><use href="#spk" class="twk" style="animation-delay:-.9s"/></g>
+     <g transform="translate(900 300) scale(1.9)"><use href="#spk" class="twk" style="animation-delay:-1.7s"/></g>
+     <g transform="translate(1040 190) scale(.9)"><use href="#spk" class="twk" style="animation-delay:-.4s"/></g>
+     <g transform="translate(640 380) scale(.8)"><use href="#spk" class="twk" style="animation-delay:-2.1s"/></g>
     </g>
-    <g fill="#fff"><g transform="translate(22 20) scale(.7)"><use href="#spk" class="twk"/></g><g transform="translate(370 210) scale(1.2)"><use href="#spk" class="twk" style="animation-delay:-1s"/></g><g transform="translate(40 300) scale(.8)"><use href="#spk" class="twk" style="animation-delay:-1.8s"/></g></g>
-    <g fill="#FFEC8A"><g transform="translate(215 290) scale(.7)"><use href="#spk" class="twk" style="animation-delay:-.5s"/></g><g transform="translate(360 360) scale(.6)"><use href="#spk" class="twk" style="animation-delay:-2.2s"/></g></g>
+    <g fill="#FFEC8A"><g transform="translate(830 220) scale(.9)"><use href="#spk" class="twk" style="animation-delay:-1.2s"/></g><g transform="translate(1130 300) scale(1.2)"><use href="#spk" class="twk" style="animation-delay:-.2s"/></g></g>
+    <!-- droplets -->
+    <g fill="#9FD7FF"><path d="M980 120c10 16 14 24 14 32a14 14 0 0 1-28 0c0-8 4-16 14-32Z"/><path d="M700 300c7 11 10 17 10 22a10 10 0 0 1-20 0c0-5 3-11 10-22Z"/></g>
    </svg>
   </div>
   <div class="scene" aria-hidden="true">
