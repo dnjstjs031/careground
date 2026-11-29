@@ -186,7 +186,8 @@ body.g .site{display:none}
  <defs>
   <path id="spk" d="M0-20C2-6 6-2 20 0 6 2 2 6 0 20-2 6-6 2-20 0-6-2-2-6 0-20Z"/>
   <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E4EAF6"/></linearGradient>
-  <linearGradient id="air" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DCEBFF"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="air" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9FF3DF"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="airv" gradientUnits="userSpaceOnUse" x1="0" y1="160" x2="0" y2="400"><stop offset="0" stop-color="#9FF3DF"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
  </defs>
 </svg>
 
@@ -231,13 +232,13 @@ body.g .site{display:none}
      <text x="36" y="50" font-family="Black Han Sans" font-size="21" fill="#2E50A0">CARE GROUND</text>
     </g>
     <g fill="none" stroke-linecap="round">
-     <path class="flow" d="M80 160 C60 220 120 250 100 320 S120 380 90 400" stroke="#DCEBFF" stroke-width="7"/>
-     <path class="flow" d="M150 162 C140 230 200 250 180 320 S200 380 170 400" stroke="#FFFFFF" stroke-width="8" style="animation-delay:-.6s"/>
-     <path class="flow" d="M220 162 C230 230 280 250 260 320 S280 380 250 400" stroke="#DCEBFF" stroke-width="7" style="animation-delay:-1.2s"/>
-     <path class="flow" d="M290 160 C310 220 350 250 330 320 S350 380 320 400" stroke="#FFFFFF" stroke-width="6" style="animation-delay:-1.8s"/>
+     <path class="flow" d="M80 160 C60 220 120 250 100 320 S120 380 90 400" stroke="url(#airv)" stroke-width="7"/>
+     <path class="flow" d="M150 162 C140 230 200 250 180 320 S200 380 170 400" stroke="url(#airv)" stroke-width="8" style="animation-delay:-.6s"/>
+     <path class="flow" d="M220 162 C230 230 280 250 260 320 S280 380 250 400" stroke="url(#airv)" stroke-width="7" style="animation-delay:-1.2s"/>
+     <path class="flow" d="M290 160 C310 220 350 250 330 320 S350 380 320 400" stroke="url(#airv)" stroke-width="6" style="animation-delay:-1.8s"/>
     </g>
-    <g fill="#fff"><use href="#spk" class="twk" transform="translate(22 20) scale(.7)"/><use href="#spk" class="twk" transform="translate(370 210) scale(1.2)" style="animation-delay:-1s"/><use href="#spk" class="twk" transform="translate(40 300) scale(.8)" style="animation-delay:-1.8s"/></g>
-    <g fill="#FFEC8A"><use href="#spk" class="twk" transform="translate(215 290) scale(.7)" style="animation-delay:-.5s"/><use href="#spk" class="twk" transform="translate(360 360) scale(.6)" style="animation-delay:-2.2s"/></g>
+    <g fill="#fff"><g transform="translate(22 20) scale(.7)"><use href="#spk" class="twk"/></g><g transform="translate(370 210) scale(1.2)"><use href="#spk" class="twk" style="animation-delay:-1s"/></g><g transform="translate(40 300) scale(.8)"><use href="#spk" class="twk" style="animation-delay:-1.8s"/></g></g>
+    <g fill="#FFEC8A"><g transform="translate(215 290) scale(.7)"><use href="#spk" class="twk" style="animation-delay:-.5s"/></g><g transform="translate(360 360) scale(.6)"><use href="#spk" class="twk" style="animation-delay:-2.2s"/></g></g>
    </svg>
   </div>
   <div class="scene" aria-hidden="true">
@@ -268,13 +269,13 @@ body.g .site{display:none}
     </g></g>
     <!-- sparkles -->
     <g fill="#fff">
-     <use href="#spk" class="twk" transform="translate(110 110) scale(1.6)"/>
-     <use href="#spk" class="twk" transform="translate(760 120) scale(1.1)" style="animation-delay:-.9s"/>
-     <use href="#spk" class="twk" transform="translate(900 300) scale(1.9)" style="animation-delay:-1.7s"/>
-     <use href="#spk" class="twk" transform="translate(1040 190) scale(.9)" style="animation-delay:-.4s"/>
-     <use href="#spk" class="twk" transform="translate(640 380) scale(.8)" style="animation-delay:-2.1s"/>
+     <g transform="translate(110 110) scale(1.6)"><use href="#spk" class="twk"/></g>
+     <g transform="translate(760 120) scale(1.1)"><use href="#spk" class="twk" style="animation-delay:-.9s"/></g>
+     <g transform="translate(900 300) scale(1.9)"><use href="#spk" class="twk" style="animation-delay:-1.7s"/></g>
+     <g transform="translate(1040 190) scale(.9)"><use href="#spk" class="twk" style="animation-delay:-.4s"/></g>
+     <g transform="translate(640 380) scale(.8)"><use href="#spk" class="twk" style="animation-delay:-2.1s"/></g>
     </g>
-    <g fill="#FFEC8A"><use href="#spk" class="twk" transform="translate(830 220) scale(.9)" style="animation-delay:-1.2s"/><use href="#spk" class="twk" transform="translate(1130 300) scale(1.2)" style="animation-delay:-.2s"/></g>
+    <g fill="#FFEC8A"><g transform="translate(830 220) scale(.9)"><use href="#spk" class="twk" style="animation-delay:-1.2s"/></g><g transform="translate(1130 300) scale(1.2)"><use href="#spk" class="twk" style="animation-delay:-.2s"/></g></g>
     <!-- droplets -->
     <g fill="#9FD7FF"><path d="M980 120c10 16 14 24 14 32a14 14 0 0 1-28 0c0-8 4-16 14-32Z"/><path d="M700 300c7 11 10 17 10 22a10 10 0 0 1-20 0c0-5 3-11 10-22Z"/></g>
    </svg>
